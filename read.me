@@ -1,0 +1,84 @@
+##  Instalimi
+
+### 1. Klono projektin
+```bash
+git clone [your-repository-url]
+cd web-scraper-project
+```
+
+### 2. Instalo libraritë
+```bash
+pip install -r requirements.txt
+```
+##  Si ta Ekzekutosh
+
+Hap terminalin në VS Code dhe thjesht ekzekutohet
+
+##  Struktura e Projektit
+
+```
+web-scraper-project/
+├── scraper.py              # Skripti kryesor
+├── requirements.txt        # Libraritë Python
+├── README.md              # Dokumentacioni (Albanian)
+├── SETUP_INSTRUCTIONS.md  # Udhëzime për setup (English)
+├── books_data.csv         # Output në CSV (krijohet kur ekzekuton)
+└── books_data.json        # Output në JSON (krijohet kur ekzekuton)
+```
+
+##  Si Funksionon Kodi
+
+### 1. Web Scraping
+```python
+def scrape_books():
+    # Nxjerr të dhëna nga books.toscrape.com
+    # Merr titujt dhe çmimet e librave
+```
+
+### 2. API Integration
+```python
+def get_exchange_rate():
+    # Thërret API-në për kurse këmbimi
+    # Merr kursin GBP -> USD dhe EUR
+```
+
+### 3. Procesimi i të Dhënave
+```python
+def combine_data(books, rates):
+    # Kombinon të dhënat
+    # Konverton çmimet në 3 valuta
+```
+
+### 4. Ruajtja e të Dhënave
+```python
+def save_to_csv(data):
+    # Ruan në format CSV
+
+def save_to_json(data):
+    # Ruan në format JSON
+```
+
+## 📊 Shembull Output
+
+### CSV Output:
+```csv
+title,price_gbp,price_usd,price_eur
+A Light in the Attic,£51.77,$65.75,€60.57
+```
+
+### JSON Output:
+```json
+{
+  "title": "A Light in the Attic",
+  "price_gbp": "£51.77",
+  "price_usd": "$65.75",
+  "price_eur": "€60.57"
+}
+```
+
+
+## 🌐 Burimet e Përdorura
+
+- **Website për Scraping**: http://books.toscrape.com/ (faqe publike për mësim)
+- **API për Valuta**: https://api.exchangerate-api.com/ (API publik, pa çelës)
+
