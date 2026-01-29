@@ -1,0 +1,62 @@
+[
+  {
+    "title": "A Light in the Attic",
+    "price_gbp": "\u00a351.77",
+    "price_usd": "$71.44",
+    "price_eur": "\u20ac59.54"
+  },
+  {
+    "title": "Tipping the Velvet",
+    "price_gbp": "\u00a353.74",
+    "price_usd": "$74.16",
+    "price_eur": "\u20ac61.80"
+  },
+  {
+    "title": "Soumission",
+    "price_gbp": "\u00a350.1",
+    "price_usd": "$69.14",
+    "price_eur": "\u20ac57.61"
+  },
+  {
+    "title": "Sharp Objects",
+    "price_gbp": "\u00a347.82",
+    "price_usd": "$65.99",
+    "price_eur": "\u20ac54.99"
+  },
+  {
+    "title": "Sapiens: A Brief History of Humankind",
+    "price_gbp": "\u00a354.23",
+    "price_usd": "$74.84",
+    "price_eur": "\u20ac62.36"
+  },
+  {
+    "title": "The Requiem Red",
+    "price_gbp": "\u00a322.65",
+    "price_usd": "$31.26",
+    "price_eur": "\u20ac26.05"
+  },
+  {
+    "title": "The Dirty Little Secrets of Getting Your Dream Job",
+    "price_gbp": "\u00a333.34",
+    "price_usd": "$46.01",
+    "price_eur": "\u20ac38.34"
+  },
+  {
+    "title": "The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",
+    "price_gbp": "\u00a317.93",
+    "price_usd": "$24.74",
+    "price_eur": "\u20ac20.62"
+  },
+  {
+    "title": "The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics",
+    "price_gbp": "\u00a322.6",
+    "price_usd": "$31.19",
+    "price_eur": "\u20ac25.99"
+  },
+  {
+    "title": "The Black Maria",
+    "price_gbp": "\u00a352.15",
+    "price_usd": "$71.97",
+    "price_eur": "\u20ac59.97"
+  }
+]
